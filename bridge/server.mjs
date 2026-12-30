@@ -98,7 +98,7 @@ async function handleInboundGroupMessage(msg) {
 
   try {
     const base = (config.opticam_url || "http://127.0.0.1:8795").replace(/\/+$/, "");
-    const chatRes = await fetch(`${base}/api/chat`, {
+    const chatRes = await fetch(`${base}/api/ai/ask`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ question, include_live_frame: true }),
@@ -109,7 +109,7 @@ async function handleInboundGroupMessage(msg) {
     let sent = null;
     if (wantsPhoto && sock) {
       try {
-        const snapRes = await fetch(`${base}/api/snapshot`);
+        const snapRes = await fetch(`${base}/api/snapshot.jpg`);
         if (snapRes.ok) {
           const buf = Buffer.from(await snapRes.arrayBuffer());
           if (buf.length > 500) {
