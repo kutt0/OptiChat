@@ -84,13 +84,13 @@ async function handleInboundGroupMessage(msg) {
   if (!config.chat_enabled || !config.chat_group_jid) return;
   const remoteJid = msg?.key?.remoteJid || "";
   if (remoteJid !== config.chat_group_jid) return;
-  if (msg?.key?.fromMe) return;
+  if (msg?.key?.id && recentBotMessageIds.has(msg.key.id)) return;
 
   const rawText = extractMessageText(msg).trim();
   if (!rawText) return;
 
   const triggerMatch = rawText.match(/^(?:@opticam\b|\/cam\b|\/opticam\b|opticam[:\s,]+)\s*(.*)$/i);
-  const repliedToBot = isReplyToBot(msg);
+  const repliedToBot = !msg?.key?.fromMe && isReplyToBot(msg);
   if (!triggerMatch && !repliedToBot) return;
 
   const question = (triggerMatch ? triggerMatch[1] : rawText).trim() || "Give a quick status check of the farm right now.";
