@@ -539,7 +539,7 @@ function getAggregateVotesInPollMessage(
 const results = getAggregateVotesInPollMessage(poll, sock.user?.id)
 ```
 
-<div className="ref-links">[Count the votes](/messaging/polls-and-events#count-the-votes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1892)</div>
+<div className="ref-links">[Count the votes](/messaging/polls-and-events#count-the-votes) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L2018)</div>
 
 ### getAggregateResponsesInEventMessage()
 
@@ -566,7 +566,7 @@ function getAggregateResponsesInEventMessage(
 const results = getAggregateResponsesInEventMessage(event, sock.user?.id)
 ```
 
-<div className="ref-links">[Read the answers](/messaging/polls-and-events#read-the-answers) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1970)</div>
+<div className="ref-links">[Read the answers](/messaging/polls-and-events#read-the-answers) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L2096)</div>
 
 ### getPollCreationMessage()
 
@@ -588,7 +588,7 @@ function getPollCreationMessage(
 console.log(getChatId(msg.key), getPollCreationMessage(msg.message)?.name)
 ```
 
-<div className="ref-links">[Skip what isn't a chat message](/messaging/receiving-messages#skip-what-isnt-a-chat-message) [Quiz](/messaging/polls-and-events#quiz) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1785)</div>
+<div className="ref-links">[Skip what isn't a chat message](/messaging/receiving-messages#skip-what-isnt-a-chat-message) [Quiz](/messaging/polls-and-events#quiz) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1911)</div>
 
 ### updateMessageWithPollUpdate()
 
@@ -613,7 +613,7 @@ function updateMessageWithPollUpdate(
 updateMessageWithPollUpdate(poll, pollUpdate)
 ```
 
-<div className="ref-links">[Count the votes](/messaging/polls-and-events#count-the-votes) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1837)</div>
+<div className="ref-links">[Count the votes](/messaging/polls-and-events#count-the-votes) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1963)</div>
 
 ### updateMessageWithPollAddOption()
 
@@ -638,7 +638,7 @@ function updateMessageWithPollAddOption(
 updateMessageWithPollAddOption(poll, update.pollAddOption)
 ```
 
-<div className="ref-links">[Count the votes](/messaging/polls-and-events#count-the-votes) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1808)</div>
+<div className="ref-links">[Count the votes](/messaging/polls-and-events#count-the-votes) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1934)</div>
 
 ### updateMessageWithEventResponse()
 
@@ -663,4 +663,4 @@ function updateMessageWithEventResponse(
 updateMessageWithEventResponse(event, response)
 ```
 
-<div className="ref-links">[Read the answers](/messaging/polls-and-events#read-the-answers) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1861)</div>
+<div className="ref-links">[Read the answers](/messaging/polls-and-events#read-the-answers) [Keep chats and contacts too](/concepts/data-store#keep-chats-and-contacts-too) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/Utils/messages.ts#L1987)</div>

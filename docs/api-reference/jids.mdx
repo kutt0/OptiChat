@@ -48,7 +48,7 @@ function jidNormalizedUser(jid: string | undefined): string
 const user = jidNormalizedUser(jid)
 ```
 
-<div className="ref-links">[Which ID to save](/concepts/jids#which-id-to-save) [Parsing and encoding](/concepts/jids#parsing-and-encoding) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L222)</div>
+<div className="ref-links">[Which ID to save](/concepts/jids#which-id-to-save) [Parsing and encoding](/concepts/jids#parsing-and-encoding) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L231)</div>
 
 ### areJidsSameUser()
 
@@ -73,7 +73,7 @@ function areJidsSameUser(jid1: string | undefined, jid2: string | undefined): bo
 areJidsSameUser(msg.key.participant ?? undefined, sock.user?.id)
 ```
 
-<div className="ref-links">[Compare and read JIDs](/concepts/jids#compare-and-read-jids) [Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L140)</div>
+<div className="ref-links">[Compare and read JIDs](/concepts/jids#compare-and-read-jids) [Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L149)</div>
 
 ### jidDecode()
 
@@ -93,7 +93,7 @@ function jidDecode(jid: string | undefined): FullJid | undefined
 jidDecode('19999999999:2@s.whatsapp.net')?.user
 ```
 
-<div className="ref-links">[Compare and read JIDs](/concepts/jids#compare-and-read-jids) [Parsing and encoding](/concepts/jids#parsing-and-encoding) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L100)</div>
+<div className="ref-links">[Compare and read JIDs](/concepts/jids#compare-and-read-jids) [Parsing and encoding](/concepts/jids#parsing-and-encoding) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L106)</div>
 
 ### jidEncode()
 
@@ -154,7 +154,7 @@ function transferDevice(fromJid: string, toJid: string): string
 const moved = transferDevice('19999999999:2@s.whatsapp.net', '123456789012345@lid')
 ```
 
-<div className="ref-links">[Parsing and encoding](/concepts/jids#parsing-and-encoding) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L239)</div>
+<div className="ref-links">[Parsing and encoding](/concepts/jids#parsing-and-encoding) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L249)</div>
 
 ### isPnUser()
 
@@ -174,7 +174,7 @@ function isPnUser(jid: string | undefined): boolean | undefined
 isPnUser('19999999999@s.whatsapp.net')
 ```
 
-<div className="ref-links">[Build the bot](/quickstart#build-the-bot) [Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L155)</div>
+<div className="ref-links">[Build the bot](/quickstart#build-the-bot) [Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L164)</div>
 
 ### isLidUser()
 
@@ -194,7 +194,7 @@ function isLidUser(jid: string | undefined): boolean | undefined
 isLidUser('123456789012345@lid')
 ```
 
-<div className="ref-links">[Which ID to save](/concepts/jids#which-id-to-save) [Build the bot](/quickstart#build-the-bot) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L162)</div>
+<div className="ref-links">[Which ID to save](/concepts/jids#which-id-to-save) [Build the bot](/quickstart#build-the-bot) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L171)</div>
 
 ### isJidGroup()
 
@@ -214,7 +214,7 @@ function isJidGroup(jid: string | undefined): boolean | undefined
 isJidGroup('123456789-123345@g.us')
 ```
 
-<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L176)</div>
+<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L185)</div>
 
 ### isJidNewsletter()
 
@@ -237,7 +237,7 @@ const sock = makeWASocket({
 })
 ```
 
-<div className="ref-links">[shouldIgnoreJid](/concepts/socket-config#shouldignorejid) [Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L190)</div>
+<div className="ref-links">[shouldIgnoreJid](/concepts/socket-config#shouldignorejid) [Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L199)</div>
 
 ### isJidBroadcast()
 
@@ -260,7 +260,7 @@ const sock = makeWASocket({
 })
 ```
 
-<div className="ref-links">[shouldIgnoreJid](/concepts/socket-config#shouldignorejid) [Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L169)</div>
+<div className="ref-links">[shouldIgnoreJid](/concepts/socket-config#shouldignorejid) [Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L178)</div>
 
 ### isJidStatusBroadcast()
 
@@ -280,7 +280,7 @@ function isJidStatusBroadcast(jid: string): jid is 'status@broadcast'
 isJidStatusBroadcast('status@broadcast')
 ```
 
-<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L183)</div>
+<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L192)</div>
 
 ### isJidBot()
 
@@ -300,7 +300,7 @@ function isJidBot(jid: string | undefined): boolean | '' | undefined
 isJidBot('13135550002@c.us')
 ```
 
-<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L214)</div>
+<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L223)</div>
 
 ### isJidMetaAI()
 
@@ -320,7 +320,7 @@ function isJidMetaAI(jid: string | undefined): boolean | undefined
 isJidMetaAI('13135550002@bot')
 ```
 
-<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L148)</div>
+<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L157)</div>
 
 ### isHostedPnUser()
 
@@ -340,7 +340,7 @@ function isHostedPnUser(jid: string | undefined): boolean | undefined
 isHostedPnUser('19999999999@hosted')
 ```
 
-<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L197)</div>
+<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L206)</div>
 
 ### isHostedLidUser()
 
@@ -360,7 +360,7 @@ function isHostedLidUser(jid: string | undefined): boolean | undefined
 isHostedLidUser('123456789012345@hosted.lid')
 ```
 
-<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L204)</div>
+<div className="ref-links">[Type checks](/concepts/jids#type-checks) [Source](https://github.com/WhiskeySockets/Baileys/blob/master/packages/baileys/src/WABinary/jid-utils.ts#L213)</div>
 
 ### getServerFromDomainType()
 
